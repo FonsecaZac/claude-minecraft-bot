@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "minecraft": {
+      "command": "D:\\node.exe",
+      "args": [
+        "C:\\Users\\SEU_USUARIO\\Downloads\\claude-minecraft-bot\\dist\\index.js"
+      ],
+      "env": {
+        "MC_PORTA": "19131"
+      }
+    }
+  }
+}
